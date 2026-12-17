@@ -1,11 +1,11 @@
-// @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
-// https://astro.build/config
+const isProd = process.env.NODE_ENV === 'production' || Boolean(process.env.GITHUB_ACTIONS);
+
 export default defineConfig({
 	site: 'https://dima9891.github.io',
-	base: '/cairn-outpost',
+	base: isProd ? '/cairn-outpost' : '/',
 	integrations: [
 		starlight({
 			title: 'Лесная застава',
