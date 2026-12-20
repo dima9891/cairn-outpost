@@ -11,8 +11,16 @@ export default defineConfig({
 			title: 'Лесная застава',
 			sidebar: [
 				{
+					label: 'Сеттинг',
+					items: [{ autogenerate: { directory: 'lore' } }]
+				},
+				{
 					label: 'Предыстории',
 					items: [{ autogenerate: { directory: 'backgrounds' } }]
+				},
+				{
+					label: 'Дополнительные правила',
+					items: [{ autogenerate: { directory: 'rules' } }]
 				},
 			],
 		}),
